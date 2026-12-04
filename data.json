@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "count": 141,
  "source": "Yahoo Finance (전일 종가 기준)",
  "stocks": {
@@ -14,19 +14,19 @@
    "high20": 208000.0,
    "low20": 170700.0,
    "position_pct": 81.2,
-   "volume": 15070243,
-   "avg_volume20": 18583557,
-   "volume_ratio": 0.81,
+   "volume": 27835042,
+   "avg_volume20": 18053935,
+   "volume_ratio": 1.54,
    "ma20": 191435,
    "trend_pct": 5.0,
    "momentum5_pct": 17.34,
    "scores": {
     "position": 81,
-    "volume": 27,
+    "volume": 51,
     "trend": 75,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000660": {
    "name": "SK하이닉스",
@@ -39,19 +39,19 @@
    "high20": 1291000.0,
    "low20": 1030000.0,
    "position_pct": 117.6,
-   "volume": 3502065,
-   "avg_volume20": 4122156,
-   "volume_ratio": 0.85,
+   "volume": 5964864,
+   "avg_volume20": 4085660,
+   "volume_ratio": 1.46,
    "ma20": 1172300,
    "trend_pct": 14.05,
    "momentum5_pct": 26.97,
    "scores": {
     "position": 100,
-    "volume": 28,
+    "volume": 49,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "005380": {
    "name": "현대차",
@@ -64,19 +64,19 @@
    "high20": 293500.0,
    "low20": 247500.0,
    "position_pct": 70.7,
-   "volume": 491553,
-   "avg_volume20": 497167,
-   "volume_ratio": 0.99,
+   "volume": 899403,
+   "avg_volume20": 467626,
+   "volume_ratio": 1.92,
    "ma20": 269200,
    "trend_pct": 4.01,
    "momentum5_pct": 8.11,
    "scores": {
     "position": 71,
-    "volume": 33,
+    "volume": 64,
     "trend": 70,
     "momentum": 91
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "373220": {
    "name": "LG에너지솔루션",
@@ -89,19 +89,19 @@
    "high20": 346000.0,
    "low20": 291500.0,
    "position_pct": 64.2,
-   "volume": 248811,
-   "avg_volume20": 693531,
-   "volume_ratio": 0.36,
+   "volume": 302640,
+   "avg_volume20": 680787,
+   "volume_ratio": 0.44,
    "ma20": 316425,
    "trend_pct": 3.18,
    "momentum5_pct": 8.11,
    "scores": {
     "position": 64,
-    "volume": 12,
+    "volume": 15,
     "trend": 66,
     "momentum": 91
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "207940": {
    "name": "삼성바이오로직스",
@@ -114,19 +114,19 @@
    "high20": 1520000.0,
    "low20": 1288000.0,
    "position_pct": 8.6,
-   "volume": 59956,
-   "avg_volume20": 64323,
-   "volume_ratio": 0.93,
+   "volume": 65697,
+   "avg_volume20": 62595,
+   "volume_ratio": 1.05,
    "ma20": 1379950,
    "trend_pct": -5.21,
    "momentum5_pct": -2.17,
    "scores": {
     "position": 9,
-    "volume": 31,
+    "volume": 35,
     "trend": 24,
     "momentum": 39
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000270": {
    "name": "기아",
@@ -139,19 +139,19 @@
    "high20": 100800.0,
    "low20": 86400.0,
    "position_pct": 87.5,
-   "volume": 961492,
-   "avg_volume20": 1053976,
-   "volume_ratio": 0.91,
+   "volume": 1618276,
+   "avg_volume20": 1019448,
+   "volume_ratio": 1.59,
    "ma20": 94825,
    "trend_pct": 4.4,
    "momentum5_pct": 5.66,
    "scores": {
     "position": 88,
-    "volume": 30,
+    "volume": 53,
     "trend": 72,
     "momentum": 78
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "068270": {
    "name": "셀트리온",
@@ -164,19 +164,19 @@
    "high20": 222500.0,
    "low20": 202000.0,
    "position_pct": 82.9,
-   "volume": 629740,
-   "avg_volume20": 640992,
-   "volume_ratio": 0.98,
+   "volume": 676773,
+   "avg_volume20": 570399,
+   "volume_ratio": 1.19,
    "ma20": 213375,
    "trend_pct": 2.64,
    "momentum5_pct": 1.62,
    "scores": {
     "position": 83,
-    "volume": 33,
+    "volume": 40,
     "trend": 63,
     "momentum": 58
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "035420": {
    "name": "NAVER",
@@ -189,19 +189,19 @@
    "high20": 194300.0,
    "low20": 150000.0,
    "position_pct": 44.2,
-   "volume": 522224,
-   "avg_volume20": 971114,
-   "volume_ratio": 0.54,
+   "volume": 787219,
+   "avg_volume20": 922568,
+   "volume_ratio": 0.85,
    "ma20": 170765,
    "trend_pct": -0.68,
    "momentum5_pct": 5.87,
    "scores": {
     "position": 44,
-    "volume": 18,
+    "volume": 28,
     "trend": 47,
     "momentum": 79
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "035720": {
    "name": "카카오",
@@ -214,19 +214,19 @@
    "high20": 32450.0,
    "low20": 28950.0,
    "position_pct": 80.0,
-   "volume": 1217092,
-   "avg_volume20": 1758625,
-   "volume_ratio": 0.69,
+   "volume": 1477136,
+   "avg_volume20": 1567765,
+   "volume_ratio": 0.94,
    "ma20": 31392,
    "trend_pct": 1.14,
    "momentum5_pct": 5.13,
    "scores": {
     "position": 80,
-    "volume": 23,
+    "volume": 31,
     "trend": 56,
     "momentum": 76
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "005490": {
    "name": "POSCO홀딩스",
@@ -239,19 +239,19 @@
    "high20": 276500.0,
    "low20": 242500.0,
    "position_pct": 77.9,
-   "volume": 274095,
-   "avg_volume20": 206848,
-   "volume_ratio": 1.33,
+   "volume": 245519,
+   "avg_volume20": 208431,
+   "volume_ratio": 1.18,
    "ma20": 261475,
    "trend_pct": 2.88,
    "momentum5_pct": 8.25,
    "scores": {
     "position": 78,
-    "volume": 44,
+    "volume": 39,
     "trend": 64,
     "momentum": 91
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "051910": {
    "name": "LG화학",
@@ -264,19 +264,19 @@
    "high20": 246000.0,
    "low20": 192600.0,
    "position_pct": 73.8,
-   "volume": 181959,
-   "avg_volume20": 196356,
-   "volume_ratio": 0.93,
+   "volume": 208878,
+   "avg_volume20": 193288,
+   "volume_ratio": 1.08,
    "ma20": 220780,
    "trend_pct": 5.08,
    "momentum5_pct": 11.27,
    "scores": {
     "position": 74,
-    "volume": 31,
+    "volume": 36,
     "trend": 75,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "006400": {
    "name": "삼성SDI",
@@ -289,19 +289,19 @@
    "high20": 509000.0,
    "low20": 396000.0,
    "position_pct": 73.0,
-   "volume": 517901,
-   "avg_volume20": 648279,
-   "volume_ratio": 0.8,
+   "volume": 627318,
+   "avg_volume20": 624415,
+   "volume_ratio": 1.0,
    "ma20": 448200,
    "trend_pct": 6.76,
    "momentum5_pct": 14.47,
    "scores": {
     "position": 73,
-    "volume": 27,
+    "volume": 33,
     "trend": 84,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "012330": {
    "name": "현대모비스",
@@ -314,19 +314,19 @@
    "high20": 364000.0,
    "low20": 313500.0,
    "position_pct": 83.2,
-   "volume": 283876,
-   "avg_volume20": 251166,
-   "volume_ratio": 1.13,
+   "volume": 327240,
+   "avg_volume20": 243529,
+   "volume_ratio": 1.34,
    "ma20": 344950,
    "trend_pct": 3.06,
    "momentum5_pct": 7.89,
    "scores": {
     "position": 83,
-    "volume": 38,
+    "volume": 45,
     "trend": 65,
     "momentum": 89
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "138040": {
    "name": "메리츠금융지주",
@@ -339,19 +339,19 @@
    "high20": 135900.0,
    "low20": 112600.0,
    "position_pct": 95.3,
-   "volume": 185478,
-   "avg_volume20": 244209,
-   "volume_ratio": 0.76,
+   "volume": 273169,
+   "avg_volume20": 233959,
+   "volume_ratio": 1.17,
    "ma20": 125860,
    "trend_pct": 7.1,
    "momentum5_pct": 9.77,
    "scores": {
     "position": 95,
-    "volume": 25,
+    "volume": 39,
     "trend": 86,
     "momentum": 99
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "105560": {
    "name": "KB금융",
@@ -364,19 +364,19 @@
    "high20": 161600.0,
    "low20": 143700.0,
    "position_pct": 38.0,
-   "volume": 772261,
-   "avg_volume20": 961921,
-   "volume_ratio": 0.8,
+   "volume": 1057134,
+   "avg_volume20": 944167,
+   "volume_ratio": 1.12,
    "ma20": 151330,
    "trend_pct": -0.55,
    "momentum5_pct": 3.58,
    "scores": {
     "position": 38,
-    "volume": 27,
+    "volume": 37,
     "trend": 47,
     "momentum": 68
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "055550": {
    "name": "신한지주",
@@ -389,19 +389,19 @@
    "high20": 90700.0,
    "low20": 82300.0,
    "position_pct": 66.7,
-   "volume": 932803,
-   "avg_volume20": 927606,
-   "volume_ratio": 1.01,
+   "volume": 1011271,
+   "avg_volume20": 912910,
+   "volume_ratio": 1.11,
    "ma20": 86320,
    "trend_pct": 1.83,
    "momentum5_pct": 3.78,
    "scores": {
     "position": 67,
-    "volume": 34,
+    "volume": 37,
     "trend": 59,
     "momentum": 69
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "086790": {
    "name": "하나금융지주",
@@ -414,19 +414,19 @@
    "high20": 126800.0,
    "low20": 116000.0,
    "position_pct": 54.6,
-   "volume": 518086,
-   "avg_volume20": 742152,
-   "volume_ratio": 0.7,
+   "volume": 1143101,
+   "avg_volume20": 729879,
+   "volume_ratio": 1.57,
    "ma20": 121145,
    "trend_pct": 0.62,
    "momentum5_pct": 2.27,
    "scores": {
     "position": 55,
-    "volume": 23,
+    "volume": 52,
     "trend": 53,
     "momentum": 61
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "316140": {
    "name": "우리금융지주",
@@ -439,19 +439,19 @@
    "high20": 33000.0,
    "low20": 30400.0,
    "position_pct": 55.8,
-   "volume": 1573384,
-   "avg_volume20": 1759344,
-   "volume_ratio": 0.89,
+   "volume": 1563747,
+   "avg_volume20": 1690541,
+   "volume_ratio": 0.92,
    "ma20": 31568,
    "trend_pct": 0.89,
    "momentum5_pct": 2.08,
    "scores": {
     "position": 56,
-    "volume": 30,
+    "volume": 31,
     "trend": 54,
     "momentum": 60
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000810": {
    "name": "삼성화재",
@@ -464,19 +464,19 @@
    "high20": 652000.0,
    "low20": 482000.0,
    "position_pct": 49.4,
-   "volume": 106363,
-   "avg_volume20": 143186,
-   "volume_ratio": 0.74,
+   "volume": 79804,
+   "avg_volume20": 143273,
+   "volume_ratio": 0.56,
    "ma20": 543850,
    "trend_pct": 4.07,
    "momentum5_pct": 10.33,
    "scores": {
     "position": 49,
-    "volume": 25,
+    "volume": 19,
     "trend": 70,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "034730": {
    "name": "SK",
@@ -489,19 +489,19 @@
    "high20": 554000.0,
    "low20": 428500.0,
    "position_pct": 112.7,
-   "volume": 132389,
-   "avg_volume20": 160942,
-   "volume_ratio": 0.82,
+   "volume": 255740,
+   "avg_volume20": 158019,
+   "volume_ratio": 1.62,
    "ma20": 485775,
    "trend_pct": 17.34,
    "momentum5_pct": 32.56,
    "scores": {
     "position": 100,
-    "volume": 27,
+    "volume": 54,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "003550": {
    "name": "LG",
@@ -514,19 +514,19 @@
    "high20": 94300.0,
    "low20": 83400.0,
    "position_pct": 137.6,
-   "volume": 343215,
-   "avg_volume20": 231869,
-   "volume_ratio": 1.48,
+   "volume": 193106,
+   "avg_volume20": 239297,
+   "volume_ratio": 0.81,
    "ma20": 90570,
    "trend_pct": 8.65,
    "momentum5_pct": 8.25,
    "scores": {
     "position": 100,
-    "volume": 49,
+    "volume": 27,
     "trend": 93,
     "momentum": 91
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "028260": {
    "name": "삼성물산",
@@ -539,19 +539,19 @@
    "high20": 290500.0,
    "low20": 243500.0,
    "position_pct": 126.6,
-   "volume": 310040,
-   "avg_volume20": 307791,
-   "volume_ratio": 1.01,
+   "volume": 323606,
+   "avg_volume20": 304259,
+   "volume_ratio": 1.06,
    "ma20": 271525,
    "trend_pct": 11.59,
    "momentum5_pct": 23.42,
    "scores": {
     "position": 100,
-    "volume": 34,
+    "volume": 35,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "329180": {
    "name": "HD현대중공업",
@@ -564,19 +564,19 @@
    "high20": 271000.0,
    "low20": 238500.0,
    "position_pct": 104.6,
-   "volume": 291638,
-   "avg_volume20": 234909,
-   "volume_ratio": 1.24,
+   "volume": 263276,
+   "avg_volume20": 234624,
+   "volume_ratio": 1.12,
    "ma20": 257525,
    "trend_pct": 5.81,
    "momentum5_pct": 14.26,
    "scores": {
     "position": 100,
-    "volume": 41,
+    "volume": 37,
     "trend": 79,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "012450": {
    "name": "한화에어로스페이스",
@@ -589,19 +589,19 @@
    "high20": 695000.0,
    "low20": 575000.0,
    "position_pct": 146.7,
-   "volume": 174993,
-   "avg_volume20": 156608,
-   "volume_ratio": 1.12,
+   "volume": 287385,
+   "avg_volume20": 154231,
+   "volume_ratio": 1.86,
    "ma20": 649600,
    "trend_pct": 15.61,
    "momentum5_pct": 19.78,
    "scores": {
     "position": 100,
-    "volume": 37,
+    "volume": 62,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "079550": {
    "name": "LIG넥스원",
@@ -614,19 +614,19 @@
    "high20": 464500.0,
    "low20": 297000.0,
    "position_pct": 115.2,
-   "volume": 142683,
-   "avg_volume20": 167112,
-   "volume_ratio": 0.85,
+   "volume": 294735,
+   "avg_volume20": 159077,
+   "volume_ratio": 1.85,
    "ma20": 378275,
    "trend_pct": 29.54,
    "momentum5_pct": 25.64,
    "scores": {
     "position": 100,
-    "volume": 28,
+    "volume": 62,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "064350": {
    "name": "현대로템",
@@ -639,19 +639,19 @@
    "high20": 75400.0,
    "low20": 57100.0,
    "position_pct": 100.5,
-   "volume": 652828,
-   "avg_volume20": 402423,
-   "volume_ratio": 1.62,
+   "volume": 441049,
+   "avg_volume20": 421301,
+   "volume_ratio": 1.05,
    "ma20": 67030,
    "trend_pct": 12.64,
    "momentum5_pct": 29.95,
    "scores": {
     "position": 100,
-    "volume": 54,
+    "volume": 35,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "034020": {
    "name": "두산에너빌리티",
@@ -664,19 +664,19 @@
    "high20": 49300.0,
    "low20": 39700.0,
    "position_pct": 156.2,
-   "volume": 4868814,
-   "avg_volume20": 2603220,
-   "volume_ratio": 1.87,
+   "volume": 5088560,
+   "avg_volume20": 2700934,
+   "volume_ratio": 1.88,
    "ma20": 44858,
    "trend_pct": 21.94,
    "momentum5_pct": 35.06,
    "scores": {
     "position": 100,
-    "volume": 62,
+    "volume": 63,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "015760": {
    "name": "한국전력",
@@ -689,19 +689,19 @@
    "high20": 31350.0,
    "low20": 24850.0,
    "position_pct": 30.8,
-   "volume": 1660810,
-   "avg_volume20": 1810090,
-   "volume_ratio": 0.92,
+   "volume": 1860316,
+   "avg_volume20": 1770791,
+   "volume_ratio": 1.05,
    "ma20": 27058,
    "trend_pct": -0.77,
    "momentum5_pct": 5.09,
    "scores": {
     "position": 31,
-    "volume": 31,
+    "volume": 35,
     "trend": 46,
     "momentum": 75
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "017670": {
    "name": "SK텔레콤",
@@ -714,19 +714,19 @@
    "high20": 83900.0,
    "low20": 64500.0,
    "position_pct": 34.0,
-   "volume": 1337899,
-   "avg_volume20": 1227215,
-   "volume_ratio": 1.09,
+   "volume": 2459940,
+   "avg_volume20": 1253649,
+   "volume_ratio": 1.96,
    "ma20": 74345,
    "trend_pct": -4.36,
    "momentum5_pct": 10.23,
    "scores": {
     "position": 34,
-    "volume": 36,
+    "volume": 65,
     "trend": 28,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "030200": {
    "name": "KT",
@@ -739,19 +739,19 @@
    "high20": 53300.0,
    "low20": 43600.0,
    "position_pct": 4.1,
-   "volume": 798677,
-   "avg_volume20": 534875,
-   "volume_ratio": 1.49,
+   "volume": 815385,
+   "avg_volume20": 551518,
+   "volume_ratio": 1.48,
    "ma20": 47762,
    "trend_pct": -7.88,
    "momentum5_pct": -4.14,
    "scores": {
     "position": 4,
-    "volume": 50,
+    "volume": 49,
     "trend": 11,
     "momentum": 29
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "032640": {
    "name": "LG유플러스",
@@ -764,19 +764,19 @@
    "high20": 16760.0,
    "low20": 14200.0,
    "position_pct": 16.4,
-   "volume": 836096,
-   "avg_volume20": 1215999,
-   "volume_ratio": 0.69,
+   "volume": 1410777,
+   "avg_volume20": 1186917,
+   "volume_ratio": 1.19,
    "ma20": 15187,
    "trend_pct": -3.73,
    "momentum5_pct": -1.75,
    "scores": {
     "position": 16,
-    "volume": 23,
+    "volume": 40,
     "trend": 31,
     "momentum": 41
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "033780": {
    "name": "KT&G",
@@ -789,19 +789,19 @@
    "high20": 194200.0,
    "low20": 170400.0,
    "position_pct": -6.7,
-   "volume": 419289,
-   "avg_volume20": 390404,
-   "volume_ratio": 1.07,
+   "volume": 401516,
+   "avg_volume20": 391179,
+   "volume_ratio": 1.03,
    "ma20": 178130,
    "trend_pct": -5.24,
    "momentum5_pct": -5.96,
    "scores": {
     "position": 0,
-    "volume": 36,
+    "volume": 34,
     "trend": 24,
     "momentum": 20
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "090430": {
    "name": "아모레퍼시픽",
@@ -814,19 +814,19 @@
    "high20": 147800.0,
    "low20": 126200.0,
    "position_pct": 71.3,
-   "volume": 197349,
-   "avg_volume20": 208611,
-   "volume_ratio": 0.95,
+   "volume": 264909,
+   "avg_volume20": 206362,
+   "volume_ratio": 1.28,
    "ma20": 135800,
    "trend_pct": 4.27,
    "momentum5_pct": -3.08,
    "scores": {
     "position": 71,
-    "volume": 32,
+    "volume": 43,
     "trend": 71,
     "momentum": 35
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "051900": {
    "name": "LG생활건강",
@@ -839,19 +839,19 @@
    "high20": 260000.0,
    "low20": 227500.0,
    "position_pct": 61.5,
-   "volume": 66934,
-   "avg_volume20": 58831,
-   "volume_ratio": 1.14,
+   "volume": 54173,
+   "avg_volume20": 57562,
+   "volume_ratio": 0.94,
    "ma20": 242050,
    "trend_pct": 2.25,
    "momentum5_pct": -0.8,
    "scores": {
     "position": 62,
-    "volume": 38,
+    "volume": 31,
     "trend": 61,
     "momentum": 46
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000100": {
    "name": "유한양행",
@@ -864,19 +864,19 @@
    "high20": 83500.0,
    "low20": 75800.0,
    "position_pct": 41.6,
-   "volume": 285317,
-   "avg_volume20": 234503,
-   "volume_ratio": 1.22,
+   "volume": 210641,
+   "avg_volume20": 230631,
+   "volume_ratio": 0.91,
    "ma20": 80275,
    "trend_pct": -1.59,
    "momentum5_pct": -3.78,
    "scores": {
     "position": 42,
-    "volume": 41,
+    "volume": 30,
     "trend": 42,
     "momentum": 31
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "028050": {
    "name": "삼성E&A",
@@ -889,19 +889,19 @@
    "high20": 68800.0,
    "low20": 55500.0,
    "position_pct": 76.7,
-   "volume": 3403684,
-   "avg_volume20": 2344692,
-   "volume_ratio": 1.45,
+   "volume": 3118987,
+   "avg_volume20": 2360642,
+   "volume_ratio": 1.32,
    "ma20": 62525,
    "trend_pct": 5.08,
    "momentum5_pct": 15.67,
    "scores": {
     "position": 77,
-    "volume": 48,
+    "volume": 44,
     "trend": 75,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "011070": {
    "name": "LG이노텍",
@@ -914,19 +914,19 @@
    "high20": 319500.0,
    "low20": 255500.0,
    "position_pct": 122.7,
-   "volume": 233133,
-   "avg_volume20": 175962,
-   "volume_ratio": 1.32,
+   "volume": 268552,
+   "avg_volume20": 176579,
+   "volume_ratio": 1.52,
    "ma20": 283825,
    "trend_pct": 17.68,
    "momentum5_pct": 30.72,
    "scores": {
     "position": 100,
-    "volume": 44,
+    "volume": 51,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "009150": {
    "name": "삼성전기",
@@ -939,19 +939,19 @@
    "high20": 995000.0,
    "low20": 754000.0,
    "position_pct": 127.0,
-   "volume": 1136649,
-   "avg_volume20": 973589,
-   "volume_ratio": 1.17,
+   "volume": 1595867,
+   "avg_volume20": 960487,
+   "volume_ratio": 1.66,
    "ma20": 858700,
    "trend_pct": 23.44,
    "momentum5_pct": 35.2,
    "scores": {
     "position": 100,
-    "volume": 39,
+    "volume": 55,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "011200": {
    "name": "HMM",
@@ -964,19 +964,19 @@
    "high20": 23300.0,
    "low20": 20000.0,
    "position_pct": 95.5,
-   "volume": 871282,
-   "avg_volume20": 1196973,
-   "volume_ratio": 0.73,
+   "volume": 1409342,
+   "avg_volume20": 1187648,
+   "volume_ratio": 1.19,
    "ma20": 21928,
    "trend_pct": 5.58,
    "momentum5_pct": 4.51,
    "scores": {
     "position": 95,
-    "volume": 24,
+    "volume": 40,
     "trend": 78,
     "momentum": 73
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000720": {
    "name": "현대건설",
@@ -989,19 +989,19 @@
    "high20": 84700.0,
    "low20": 66300.0,
    "position_pct": 95.1,
-   "volume": 613134,
-   "avg_volume20": 448988,
-   "volume_ratio": 1.37,
+   "volume": 501055,
+   "avg_volume20": 451069,
+   "volume_ratio": 1.11,
    "ma20": 76655,
    "trend_pct": 9.32,
    "momentum5_pct": 25.07,
    "scores": {
     "position": 95,
-    "volume": 46,
+    "volume": 37,
     "trend": 97,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "047050": {
    "name": "포스코인터내셔널",
@@ -1014,19 +1014,19 @@
    "high20": 50700.0,
    "low20": 45150.0,
    "position_pct": 101.8,
-   "volume": 259024,
-   "avg_volume20": 325355,
-   "volume_ratio": 0.8,
+   "volume": 567596,
+   "avg_volume20": 322836,
+   "volume_ratio": 1.76,
    "ma20": 48340,
    "trend_pct": 5.09,
    "momentum5_pct": 9.13,
    "scores": {
     "position": 100,
-    "volume": 27,
+    "volume": 59,
     "trend": 75,
     "momentum": 96
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "010950": {
    "name": "S-Oil",
@@ -1039,8 +1039,8 @@
    "high20": 108300.0,
    "low20": 93300.0,
    "position_pct": 60.0,
-   "volume": 256457,
-   "avg_volume20": 313046,
+   "volume": 238405,
+   "avg_volume20": 290906,
    "volume_ratio": 0.82,
    "ma20": 101565,
    "trend_pct": 0.72,
@@ -1051,7 +1051,7 @@
     "trend": 54,
     "momentum": 71
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "096770": {
    "name": "SK이노베이션",
@@ -1064,19 +1064,19 @@
    "high20": 114200.0,
    "low20": 90000.0,
    "position_pct": 37.6,
-   "volume": 372212,
-   "avg_volume20": 515438,
-   "volume_ratio": 0.72,
+   "volume": 429301,
+   "avg_volume20": 480106,
+   "volume_ratio": 0.89,
    "ma20": 100640,
    "trend_pct": -1.53,
    "momentum5_pct": 6.67,
    "scores": {
     "position": 38,
-    "volume": 24,
+    "volume": 30,
     "trend": 42,
     "momentum": 83
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "003670": {
    "name": "포스코퓨처엠",
@@ -1089,19 +1089,19 @@
    "high20": 185700.0,
    "low20": 150900.0,
    "position_pct": 112.4,
-   "volume": 268235,
-   "avg_volume20": 286464,
-   "volume_ratio": 0.94,
+   "volume": 353742,
+   "avg_volume20": 275335,
+   "volume_ratio": 1.28,
    "ma20": 170195,
    "trend_pct": 11.64,
    "momentum5_pct": 16.42,
    "scores": {
     "position": 100,
-    "volume": 31,
+    "volume": 43,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "010130": {
    "name": "고려아연",
@@ -1114,19 +1114,19 @@
    "high20": 989000.0,
    "low20": 727000.0,
    "position_pct": 54.6,
-   "volume": 18157,
-   "avg_volume20": 19925,
-   "volume_ratio": 0.91,
+   "volume": 34088,
+   "avg_volume20": 18005,
+   "volume_ratio": 1.89,
    "ma20": 836750,
    "trend_pct": 3.97,
    "momentum5_pct": 13.58,
    "scores": {
     "position": 55,
-    "volume": 30,
+    "volume": 63,
     "trend": 70,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "006800": {
    "name": "미래에셋증권",
@@ -1139,19 +1139,19 @@
    "high20": 25500.0,
    "low20": 18240.0,
    "position_pct": 128.2,
-   "volume": 3021181,
-   "avg_volume20": 1519269,
-   "volume_ratio": 1.99,
+   "volume": 2595243,
+   "avg_volume20": 1626218,
+   "volume_ratio": 1.6,
    "ma20": 21628,
    "trend_pct": 27.38,
    "momentum5_pct": 37.89,
    "scores": {
     "position": 100,
-    "volume": 66,
+    "volume": 53,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "039490": {
    "name": "키움증권",
@@ -1164,19 +1164,19 @@
    "high20": 254000.0,
    "low20": 179200.0,
    "position_pct": 82.6,
-   "volume": 179008,
-   "avg_volume20": 134717,
-   "volume_ratio": 1.33,
+   "volume": 229058,
+   "avg_volume20": 139218,
+   "volume_ratio": 1.65,
    "ma20": 205440,
    "trend_pct": 17.31,
    "momentum5_pct": 18.14,
    "scores": {
     "position": 83,
-    "volume": 44,
+    "volume": 55,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "016360": {
    "name": "삼성증권",
@@ -1189,19 +1189,19 @@
    "high20": 83500.0,
    "low20": 67600.0,
    "position_pct": 93.1,
-   "volume": 458793,
-   "avg_volume20": 373024,
-   "volume_ratio": 1.23,
+   "volume": 508733,
+   "avg_volume20": 386454,
+   "volume_ratio": 1.32,
    "ma20": 73720,
    "trend_pct": 11.77,
    "momentum5_pct": 18.73,
    "scores": {
     "position": 93,
-    "volume": 41,
+    "volume": 44,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "071050": {
    "name": "한국금융지주",
@@ -1214,19 +1214,19 @@
    "high20": 161400.0,
    "low20": 117400.0,
    "position_pct": 99.8,
-   "volume": 247089,
-   "avg_volume20": 268665,
-   "volume_ratio": 0.92,
+   "volume": 435778,
+   "avg_volume20": 274001,
+   "volume_ratio": 1.59,
    "ma20": 131685,
    "trend_pct": 22.49,
    "momentum5_pct": 28.02,
    "scores": {
     "position": 100,
-    "volume": 31,
+    "volume": 53,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "086280": {
    "name": "현대글로비스",
@@ -1239,19 +1239,19 @@
    "high20": 211500.0,
    "low20": 189300.0,
    "position_pct": 100.0,
-   "volume": 85477,
-   "avg_volume20": 118085,
-   "volume_ratio": 0.72,
+   "volume": 119067,
+   "avg_volume20": 116979,
+   "volume_ratio": 1.02,
    "ma20": 202670,
    "trend_pct": 4.36,
    "momentum5_pct": 6.76,
    "scores": {
     "position": 100,
-    "volume": 24,
+    "volume": 34,
     "trend": 72,
     "momentum": 84
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "003490": {
    "name": "대한항공",
@@ -1264,19 +1264,19 @@
    "high20": 32450.0,
    "low20": 29100.0,
    "position_pct": 61.2,
-   "volume": 1476799,
-   "avg_volume20": 2674922,
-   "volume_ratio": 0.55,
+   "volume": 1632109,
+   "avg_volume20": 2546964,
+   "volume_ratio": 0.64,
    "ma20": 31100,
    "trend_pct": 0.16,
    "momentum5_pct": 4.88,
    "scores": {
     "position": 61,
-    "volume": 18,
+    "volume": 21,
     "trend": 51,
     "momentum": 74
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "272210": {
    "name": "한화시스템",
@@ -1289,19 +1289,19 @@
    "high20": 62700.0,
    "low20": 44400.0,
    "position_pct": 131.1,
-   "volume": 821631,
-   "avg_volume20": 618035,
-   "volume_ratio": 1.33,
+   "volume": 623134,
+   "avg_volume20": 604732,
+   "volume_ratio": 1.03,
    "ma20": 53152,
    "trend_pct": 28.69,
    "momentum5_pct": 39.45,
    "scores": {
     "position": 100,
-    "volume": 44,
+    "volume": 34,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "047810": {
    "name": "한국항공우주",
@@ -1314,19 +1314,19 @@
    "high20": 109000.0,
    "low20": 93100.0,
    "position_pct": 132.7,
-   "volume": 263755,
-   "avg_volume20": 256064,
-   "volume_ratio": 1.03,
+   "volume": 246493,
+   "avg_volume20": 251109,
+   "volume_ratio": 0.98,
    "ma20": 103505,
    "trend_pct": 10.33,
    "momentum5_pct": 15.47,
    "scores": {
     "position": 100,
-    "volume": 34,
+    "volume": 33,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "042700": {
    "name": "한미반도체",
@@ -1339,19 +1339,19 @@
    "high20": 184000.0,
    "low20": 147300.0,
    "position_pct": 97.8,
-   "volume": 530872,
-   "avg_volume20": 687820,
-   "volume_ratio": 0.77,
+   "volume": 927077,
+   "avg_volume20": 675337,
+   "volume_ratio": 1.37,
    "ma20": 167180,
    "trend_pct": 9.58,
    "momentum5_pct": 24.04,
    "scores": {
     "position": 98,
-    "volume": 26,
+    "volume": 46,
     "trend": 98,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000880": {
    "name": "한화",
@@ -1364,19 +1364,19 @@
    "high20": 85000.0,
    "low20": 63500.0,
    "position_pct": 113.5,
-   "volume": 161684,
-   "avg_volume20": 129856,
-   "volume_ratio": 1.25,
+   "volume": 150299,
+   "avg_volume20": 133494,
+   "volume_ratio": 1.13,
    "ma20": 73775,
    "trend_pct": 19.15,
    "momentum5_pct": 33.59,
    "scores": {
     "position": 100,
-    "volume": 42,
+    "volume": 38,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "005830": {
    "name": "DB손해보험",
@@ -1389,19 +1389,19 @@
    "high20": 179200.0,
    "low20": 159000.0,
    "position_pct": 15.8,
-   "volume": 258794,
-   "avg_volume20": 193657,
-   "volume_ratio": 1.34,
+   "volume": 336400,
+   "avg_volume20": 196952,
+   "volume_ratio": 1.71,
    "ma20": 166075,
    "trend_pct": -2.33,
    "momentum5_pct": -1.64,
    "scores": {
     "position": 16,
-    "volume": 45,
+    "volume": 57,
     "trend": 38,
     "momentum": 42
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "032830": {
    "name": "삼성생명",
@@ -1414,19 +1414,19 @@
    "high20": 280000.0,
    "low20": 220000.0,
    "position_pct": 100.0,
-   "volume": 329745,
-   "avg_volume20": 284965,
-   "volume_ratio": 1.16,
+   "volume": 367890,
+   "avg_volume20": 289320,
+   "volume_ratio": 1.27,
    "ma20": 247900,
    "trend_pct": 12.95,
    "momentum5_pct": 25.0,
    "scores": {
     "position": 100,
-    "volume": 39,
+    "volume": 42,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "010140": {
    "name": "삼성중공업",
@@ -1439,19 +1439,19 @@
    "high20": 16960.0,
    "low20": 13900.0,
    "position_pct": 88.2,
-   "volume": 5104118,
-   "avg_volume20": 3930509,
-   "volume_ratio": 1.3,
+   "volume": 5306188,
+   "avg_volume20": 4019664,
+   "volume_ratio": 1.32,
    "ma20": 15671,
    "trend_pct": 5.93,
    "momentum5_pct": 19.42,
    "scores": {
     "position": 88,
-    "volume": 43,
+    "volume": 44,
     "trend": 80,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "009540": {
    "name": "HD한국조선해양",
@@ -1464,19 +1464,19 @@
    "high20": 246000.0,
    "low20": 213500.0,
    "position_pct": 120.0,
-   "volume": 201622,
-   "avg_volume20": 170716,
-   "volume_ratio": 1.18,
+   "volume": 221296,
+   "avg_volume20": 168336,
+   "volume_ratio": 1.31,
    "ma20": 233850,
    "trend_pct": 7.98,
    "momentum5_pct": 13.23,
    "scores": {
     "position": 100,
-    "volume": 39,
+    "volume": 44,
     "trend": 90,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "042660": {
    "name": "한화오션",
@@ -1489,19 +1489,19 @@
    "high20": 49250.0,
    "low20": 39900.0,
    "position_pct": 131.6,
-   "volume": 841658,
-   "avg_volume20": 931198,
-   "volume_ratio": 0.9,
+   "volume": 909094,
+   "avg_volume20": 916142,
+   "volume_ratio": 0.99,
    "ma20": 45838,
    "trend_pct": 13.88,
    "momentum5_pct": 26.09,
    "scores": {
     "position": 100,
-    "volume": 30,
+    "volume": 33,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "034220": {
    "name": "LG디스플레이",
@@ -1514,19 +1514,19 @@
    "high20": 7420.0,
    "low20": 6450.0,
    "position_pct": 81.4,
-   "volume": 3129635,
-   "avg_volume20": 2238432,
-   "volume_ratio": 1.4,
+   "volume": 3714017,
+   "avg_volume20": 2242597,
+   "volume_ratio": 1.66,
    "ma20": 6937,
    "trend_pct": 4.37,
    "momentum5_pct": 11.9,
    "scores": {
     "position": 81,
-    "volume": 47,
+    "volume": 55,
     "trend": 72,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "011170": {
    "name": "롯데케미칼",
@@ -1539,19 +1539,19 @@
    "high20": 50400.0,
    "low20": 42750.0,
    "position_pct": 51.6,
-   "volume": 100315,
-   "avg_volume20": 94267,
-   "volume_ratio": 1.06,
+   "volume": 99922,
+   "avg_volume20": 93264,
+   "volume_ratio": 1.07,
    "ma20": 45465,
    "trend_pct": 2.72,
    "momentum5_pct": 6.86,
    "scores": {
     "position": 52,
-    "volume": 35,
+    "volume": 36,
     "trend": 64,
     "momentum": 84
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "004020": {
    "name": "현대제철",
@@ -1564,19 +1564,19 @@
    "high20": 29000.0,
    "low20": 26200.0,
    "position_pct": 57.1,
-   "volume": 375740,
-   "avg_volume20": 312745,
-   "volume_ratio": 1.2,
+   "volume": 344253,
+   "avg_volume20": 310613,
+   "volume_ratio": 1.11,
    "ma20": 27808,
    "trend_pct": -0.03,
    "momentum5_pct": 6.11,
    "scores": {
     "position": 57,
-    "volume": 40,
+    "volume": 37,
     "trend": 50,
     "momentum": 81
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "005940": {
    "name": "NH투자증권",
@@ -1589,19 +1589,19 @@
    "high20": 25250.0,
    "low20": 21650.0,
    "position_pct": 100.0,
-   "volume": 457266,
-   "avg_volume20": 563278,
-   "volume_ratio": 0.81,
+   "volume": 601893,
+   "avg_volume20": 564459,
+   "volume_ratio": 1.07,
    "ma20": 23082,
    "trend_pct": 9.39,
    "momentum5_pct": 14.0,
    "scores": {
     "position": 100,
-    "volume": 27,
+    "volume": 36,
     "trend": 97,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "001040": {
    "name": "CJ",
@@ -1614,19 +1614,19 @@
    "high20": 132900.0,
    "low20": 110100.0,
    "position_pct": 93.4,
-   "volume": 51263,
-   "avg_volume20": 98654,
-   "volume_ratio": 0.52,
+   "volume": 46554,
+   "avg_volume20": 97612,
+   "volume_ratio": 0.48,
    "ma20": 118250,
    "trend_pct": 11.12,
    "momentum5_pct": 5.12,
    "scores": {
     "position": 93,
-    "volume": 17,
+    "volume": 16,
     "trend": 100,
     "momentum": 76
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "004990": {
    "name": "롯데지주",
@@ -1639,19 +1639,19 @@
    "high20": 22950.0,
    "low20": 21200.0,
    "position_pct": 97.1,
-   "volume": 91644,
-   "avg_volume20": 305435,
-   "volume_ratio": 0.3,
+   "volume": 133604,
+   "avg_volume20": 303625,
+   "volume_ratio": 0.44,
    "ma20": 22205,
    "trend_pct": 3.13,
    "momentum5_pct": 8.02,
    "scores": {
     "position": 97,
-    "volume": 10,
+    "volume": 15,
     "trend": 66,
     "momentum": 90
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "078930": {
    "name": "GS",
@@ -1664,19 +1664,19 @@
    "high20": 84000.0,
    "low20": 68400.0,
    "position_pct": 91.7,
-   "volume": 580549,
-   "avg_volume20": 369014,
-   "volume_ratio": 1.57,
+   "volume": 472546,
+   "avg_volume20": 385371,
+   "volume_ratio": 1.23,
    "ma20": 77300,
    "trend_pct": 6.99,
    "momentum5_pct": 20.91,
    "scores": {
     "position": 92,
-    "volume": 52,
+    "volume": 41,
     "trend": 85,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "006360": {
    "name": "GS건설",
@@ -1689,19 +1689,19 @@
    "high20": 31900.0,
    "low20": 25050.0,
    "position_pct": 97.8,
-   "volume": 2066304,
-   "avg_volume20": 1216263,
-   "volume_ratio": 1.7,
+   "volume": 2105685,
+   "avg_volume20": 1285045,
+   "volume_ratio": 1.64,
    "ma20": 29078,
    "trend_pct": 9.19,
    "momentum5_pct": 25.74,
    "scores": {
     "position": 98,
-    "volume": 57,
+    "volume": 55,
     "trend": 96,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000120": {
    "name": "CJ대한통운",
@@ -1714,19 +1714,19 @@
    "high20": 71400.0,
    "low20": 66800.0,
    "position_pct": 91.3,
-   "volume": 55813,
-   "avg_volume20": 46451,
-   "volume_ratio": 1.2,
+   "volume": 74017,
+   "avg_volume20": 46197,
+   "volume_ratio": 1.6,
    "ma20": 69085,
    "trend_pct": 2.77,
    "momentum5_pct": 1.87,
    "scores": {
     "position": 91,
-    "volume": 40,
+    "volume": 53,
     "trend": 64,
     "momentum": 59
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "021240": {
    "name": "코웨이",
@@ -1739,19 +1739,19 @@
    "high20": 109800.0,
    "low20": 97600.0,
    "position_pct": 13.1,
-   "volume": 134700,
-   "avg_volume20": 171028,
-   "volume_ratio": 0.79,
+   "volume": 167379,
+   "avg_volume20": 168357,
+   "volume_ratio": 0.99,
    "ma20": 101545,
    "trend_pct": -2.31,
    "momentum5_pct": -0.5,
    "scores": {
     "position": 13,
-    "volume": 26,
+    "volume": 33,
     "trend": 38,
     "momentum": 47
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "259960": {
    "name": "크래프톤",
@@ -1764,19 +1764,19 @@
    "high20": 221000.0,
    "low20": 190900.0,
    "position_pct": 22.6,
-   "volume": 125966,
-   "avg_volume20": 121893,
-   "volume_ratio": 1.03,
+   "volume": 122772,
+   "avg_volume20": 116551,
+   "volume_ratio": 1.05,
    "ma20": 203325,
    "trend_pct": -2.77,
    "momentum5_pct": -5.86,
    "scores": {
     "position": 23,
-    "volume": 34,
+    "volume": 35,
     "trend": 36,
     "momentum": 21
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "251270": {
    "name": "넷마블",
@@ -1789,19 +1789,19 @@
    "high20": 36700.0,
    "low20": 30150.0,
    "position_pct": 21.4,
-   "volume": 102342,
-   "avg_volume20": 164878,
-   "volume_ratio": 0.62,
+   "volume": 130004,
+   "avg_volume20": 156427,
+   "volume_ratio": 0.83,
    "ma20": 32210,
    "trend_pct": -2.05,
    "momentum5_pct": -1.41,
    "scores": {
     "position": 21,
-    "volume": 21,
+    "volume": 28,
     "trend": 40,
     "momentum": 43
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "036570": {
    "name": "엔씨소프트",
@@ -1814,44 +1814,44 @@
    "high20": 213500.0,
    "low20": 168900.0,
    "position_pct": 44.2,
-   "volume": 76746,
-   "avg_volume20": 103094,
-   "volume_ratio": 0.74,
+   "volume": 80424,
+   "avg_volume20": 102529,
+   "volume_ratio": 0.78,
    "ma20": 188255,
    "trend_pct": 0.18,
    "momentum5_pct": 1.4,
    "scores": {
     "position": 44,
-    "volume": 25,
+    "volume": 26,
     "trend": 51,
     "momentum": 57
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "263750": {
    "name": "펄어비스",
    "code": "263750",
    "market": "코스피",
    "symbol": "263750.KS",
-   "price": 32250.0,
-   "prev_close": 30500.0,
-   "change_pct": 5.74,
+   "price": 32700.0,
+   "prev_close": 32250.0,
+   "change_pct": 1.4,
    "high20": 33200.0,
    "low20": 26850.0,
-   "position_pct": 85.0,
-   "volume": 311951,
-   "avg_volume20": 287355,
-   "volume_ratio": 1.09,
-   "ma20": 29698,
-   "trend_pct": 8.59,
-   "momentum5_pct": 12.76,
+   "position_pct": 92.1,
+   "volume": 242140,
+   "avg_volume20": 291972,
+   "volume_ratio": 0.83,
+   "ma20": 29728,
+   "trend_pct": 10.0,
+   "momentum5_pct": 17.2,
    "scores": {
-    "position": 85,
-    "volume": 36,
-    "trend": 93,
+    "position": 92,
+    "volume": 28,
+    "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "095660": {
    "name": "네오위즈",
@@ -1864,19 +1864,19 @@
    "high20": 18120.0,
    "low20": 15120.0,
    "position_pct": 39.7,
-   "volume": 49421,
-   "avg_volume20": 63842,
-   "volume_ratio": 0.77,
+   "volume": 65105,
+   "avg_volume20": 62651,
+   "volume_ratio": 1.04,
    "ma20": 16294,
    "trend_pct": 0.1,
    "momentum5_pct": 2.39,
    "scores": {
     "position": 40,
-    "volume": 26,
+    "volume": 35,
     "trend": 51,
     "momentum": 62
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "112040": {
    "name": "위메이드",
@@ -1889,19 +1889,19 @@
    "high20": 15600.0,
    "low20": 13530.0,
    "position_pct": 83.6,
-   "volume": 100126,
-   "avg_volume20": 163705,
-   "volume_ratio": 0.61,
+   "volume": 125497,
+   "avg_volume20": 162836,
+   "volume_ratio": 0.77,
    "ma20": 14366,
    "trend_pct": 6.22,
    "momentum5_pct": 7.92,
    "scores": {
     "position": 84,
-    "volume": 20,
+    "volume": 26,
     "trend": 81,
     "momentum": 90
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "030000": {
    "name": "제일기획",
@@ -1914,19 +1914,19 @@
    "high20": 19800.0,
    "low20": 18230.0,
    "position_pct": 87.3,
-   "volume": 491328,
-   "avg_volume20": 357506,
-   "volume_ratio": 1.37,
+   "volume": 734139,
+   "avg_volume20": 360791,
+   "volume_ratio": 2.03,
    "ma20": 19214,
    "trend_pct": 2.01,
    "momentum5_pct": 0.36,
    "scores": {
     "position": 87,
-    "volume": 46,
+    "volume": 68,
     "trend": 60,
     "momentum": 52
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "323410": {
    "name": "카카오뱅크",
@@ -1939,19 +1939,19 @@
    "high20": 23200.0,
    "low20": 20250.0,
    "position_pct": 89.8,
-   "volume": 463766,
-   "avg_volume20": 707090,
-   "volume_ratio": 0.66,
+   "volume": 480279,
+   "avg_volume20": 688748,
+   "volume_ratio": 0.7,
    "ma20": 21488,
    "trend_pct": 6.57,
    "momentum5_pct": 3.62,
    "scores": {
     "position": 90,
-    "volume": 22,
+    "volume": 23,
     "trend": 83,
     "momentum": 68
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "377300": {
    "name": "카카오페이",
@@ -1964,19 +1964,19 @@
    "high20": 34950.0,
    "low20": 31600.0,
    "position_pct": 143.3,
-   "volume": 546626,
-   "avg_volume20": 150822,
-   "volume_ratio": 3.62,
+   "volume": 378653,
+   "avg_volume20": 167083,
+   "volume_ratio": 2.27,
    "ma20": 33462,
    "trend_pct": 8.78,
    "momentum5_pct": 12.87,
    "scores": {
     "position": 100,
-    "volume": 100,
+    "volume": 76,
     "trend": 94,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000150": {
    "name": "두산",
@@ -1989,19 +1989,19 @@
    "high20": 719000.0,
    "low20": 526000.0,
    "position_pct": 108.8,
-   "volume": 142706,
-   "avg_volume20": 156287,
-   "volume_ratio": 0.91,
+   "volume": 231866,
+   "avg_volume20": 155724,
+   "volume_ratio": 1.49,
    "ma20": 607900,
    "trend_pct": 21.07,
    "momentum5_pct": 38.35,
    "scores": {
     "position": 100,
-    "volume": 30,
+    "volume": 50,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "298040": {
    "name": "효성중공업",
@@ -2014,19 +2014,19 @@
    "high20": 2116000.0,
    "low20": 1549000.0,
    "position_pct": 150.8,
-   "volume": 130684,
-   "avg_volume20": 53477,
-   "volume_ratio": 2.44,
+   "volume": 105846,
+   "avg_volume20": 55876,
+   "volume_ratio": 1.89,
    "ma20": 1780000,
    "trend_pct": 35.06,
    "momentum5_pct": 49.04,
    "scores": {
     "position": 100,
-    "volume": 81,
+    "volume": 63,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "006260": {
    "name": "LS",
@@ -2039,19 +2039,19 @@
    "high20": 212500.0,
    "low20": 154800.0,
    "position_pct": 136.4,
-   "volume": 274421,
-   "avg_volume20": 155136,
-   "volume_ratio": 1.77,
+   "volume": 223372,
+   "avg_volume20": 156648,
+   "volume_ratio": 1.43,
    "ma20": 180175,
    "trend_pct": 29.6,
    "momentum5_pct": 50.84,
    "scores": {
     "position": 100,
-    "volume": 59,
+    "volume": 48,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "010120": {
    "name": "LS ELECTRIC",
@@ -2064,19 +2064,19 @@
    "high20": 151700.0,
    "low20": 109700.0,
    "position_pct": 148.3,
-   "volume": 1705493,
-   "avg_volume20": 751038,
-   "volume_ratio": 2.27,
+   "volume": 1515565,
+   "avg_volume20": 769447,
+   "volume_ratio": 1.97,
    "ma20": 123790,
    "trend_pct": 38.94,
    "momentum5_pct": 51.68,
    "scores": {
     "position": 100,
-    "volume": 76,
+    "volume": 66,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "103590": {
    "name": "일진전기",
@@ -2089,19 +2089,19 @@
    "high20": 63300.0,
    "low20": 42100.0,
    "position_pct": 127.4,
-   "volume": 775406,
-   "avg_volume20": 376099,
-   "volume_ratio": 2.06,
+   "volume": 765846,
+   "avg_volume20": 398510,
+   "volume_ratio": 1.92,
    "ma20": 54210,
    "trend_pct": 27.47,
    "momentum5_pct": 37.1,
    "scores": {
     "position": 100,
-    "volume": 69,
+    "volume": 64,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "001440": {
    "name": "대한전선",
@@ -2114,19 +2114,19 @@
    "high20": 20250.0,
    "low20": 16350.0,
    "position_pct": 189.7,
-   "volume": 16934188,
-   "avg_volume20": 1699373,
-   "volume_ratio": 9.96,
+   "volume": 5605907,
+   "avg_volume20": 2450972,
+   "volume_ratio": 2.29,
    "ma20": 18154,
    "trend_pct": 30.82,
    "momentum5_pct": 45.26,
    "scores": {
     "position": 100,
-    "volume": 100,
+    "volume": 76,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "267260": {
    "name": "HD현대일렉트릭",
@@ -2139,19 +2139,19 @@
    "high20": 493000.0,
    "low20": 356000.0,
    "position_pct": 172.3,
-   "volume": 576700,
-   "avg_volume20": 177087,
-   "volume_ratio": 3.26,
+   "volume": 444317,
+   "avg_volume20": 194424,
+   "volume_ratio": 2.29,
    "ma20": 415350,
    "trend_pct": 42.53,
    "momentum5_pct": 52.77,
    "scores": {
     "position": 100,
-    "volume": 100,
+    "volume": 76,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "267250": {
    "name": "HD현대",
@@ -2164,19 +2164,19 @@
    "high20": 129900.0,
    "low20": 106600.0,
    "position_pct": 117.6,
-   "volume": 266365,
-   "avg_volume20": 186925,
-   "volume_ratio": 1.42,
+   "volume": 229428,
+   "avg_volume20": 187661,
+   "volume_ratio": 1.22,
    "ma20": 120960,
    "trend_pct": 10.78,
    "momentum5_pct": 18.27,
    "scores": {
     "position": 100,
-    "volume": 47,
+    "volume": 41,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "402340": {
    "name": "SK스퀘어",
@@ -2189,19 +2189,19 @@
    "high20": 836000.0,
    "low20": 635000.0,
    "position_pct": 107.5,
-   "volume": 707164,
-   "avg_volume20": 652961,
-   "volume_ratio": 1.08,
+   "volume": 748720,
+   "avg_volume20": 652518,
+   "volume_ratio": 1.15,
    "ma20": 733900,
    "trend_pct": 15.96,
    "momentum5_pct": 30.52,
    "scores": {
     "position": 100,
-    "volume": 36,
+    "volume": 38,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "011790": {
    "name": "SKC",
@@ -2214,19 +2214,19 @@
    "high20": 75900.0,
    "low20": 62600.0,
    "position_pct": 100.0,
-   "volume": 132578,
-   "avg_volume20": 148850,
-   "volume_ratio": 0.89,
+   "volume": 174701,
+   "avg_volume20": 145890,
+   "volume_ratio": 1.2,
    "ma20": 69475,
    "trend_pct": 9.25,
    "momentum5_pct": 20.48,
    "scores": {
     "position": 100,
-    "volume": 30,
+    "volume": 40,
     "trend": 96,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "011780": {
    "name": "금호석유",
@@ -2239,19 +2239,19 @@
    "high20": 111900.0,
    "low20": 88900.0,
    "position_pct": 37.4,
-   "volume": 55380,
-   "avg_volume20": 72027,
-   "volume_ratio": 0.77,
+   "volume": 58428,
+   "avg_volume20": 71959,
+   "volume_ratio": 0.81,
    "ma20": 94945,
    "trend_pct": 2.69,
    "momentum5_pct": 6.32,
    "scores": {
     "position": 37,
-    "volume": 26,
+    "volume": 27,
     "trend": 63,
     "momentum": 82
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "128940": {
    "name": "한미약품",
@@ -2264,19 +2264,19 @@
    "high20": 509000.0,
    "low20": 422000.0,
    "position_pct": 79.9,
-   "volume": 83194,
-   "avg_volume20": 132702,
-   "volume_ratio": 0.63,
+   "volume": 70102,
+   "avg_volume20": 123293,
+   "volume_ratio": 0.57,
    "ma20": 468275,
    "trend_pct": 4.96,
    "momentum5_pct": 5.36,
    "scores": {
     "position": 80,
-    "volume": 21,
+    "volume": 19,
     "trend": 75,
     "momentum": 77
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "069620": {
    "name": "대웅제약",
@@ -2289,19 +2289,19 @@
    "high20": 106700.0,
    "low20": 92500.0,
    "position_pct": 8.5,
-   "volume": 27863,
-   "avg_volume20": 27964,
-   "volume_ratio": 1.0,
+   "volume": 42134,
+   "avg_volume20": 28159,
+   "volume_ratio": 1.5,
    "ma20": 97780,
    "trend_pct": -4.17,
    "momentum5_pct": 0.54,
    "scores": {
     "position": 8,
-    "volume": 33,
+    "volume": 50,
     "trend": 29,
     "momentum": 53
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "185750": {
    "name": "종근당",
@@ -2314,19 +2314,19 @@
    "high20": 64600.0,
    "low20": 56700.0,
    "position_pct": 89.9,
-   "volume": 43350,
-   "avg_volume20": 18810,
-   "volume_ratio": 2.3,
+   "volume": 12352,
+   "avg_volume20": 19337,
+   "volume_ratio": 0.64,
    "ma20": 61250,
    "trend_pct": 4.16,
    "momentum5_pct": 12.52,
    "scores": {
     "position": 90,
-    "volume": 77,
+    "volume": 21,
     "trend": 71,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "006280": {
    "name": "GC녹십자",
@@ -2339,19 +2339,19 @@
    "high20": 142300.0,
    "low20": 122100.0,
    "position_pct": 26.2,
-   "volume": 20674,
-   "avg_volume20": 26143,
-   "volume_ratio": 0.79,
+   "volume": 30244,
+   "avg_volume20": 24152,
+   "volume_ratio": 1.25,
    "ma20": 131495,
    "trend_pct": -3.11,
    "momentum5_pct": -0.39,
    "scores": {
     "position": 26,
-    "volume": 26,
+    "volume": 42,
     "trend": 34,
     "momentum": 48
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "271560": {
    "name": "오리온",
@@ -2364,9 +2364,9 @@
    "high20": 121000.0,
    "low20": 112300.0,
    "position_pct": 17.2,
-   "volume": 91107,
-   "avg_volume20": 112610,
-   "volume_ratio": 0.81,
+   "volume": 91284,
+   "avg_volume20": 110811,
+   "volume_ratio": 0.82,
    "ma20": 115135,
    "trend_pct": -1.16,
    "momentum5_pct": -4.53,
@@ -2376,7 +2376,7 @@
     "trend": 44,
     "momentum": 27
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "004370": {
    "name": "농심",
@@ -2389,19 +2389,19 @@
    "high20": 409000.0,
    "low20": 332500.0,
    "position_pct": 20.3,
-   "volume": 19862,
-   "avg_volume20": 20372,
-   "volume_ratio": 0.97,
+   "volume": 28160,
+   "avg_volume20": 20408,
+   "volume_ratio": 1.38,
    "ma20": 360000,
    "trend_pct": -3.33,
    "momentum5_pct": -1.0,
    "scores": {
     "position": 20,
-    "volume": 32,
+    "volume": 46,
     "trend": 33,
     "momentum": 45
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000080": {
    "name": "하이트진로",
@@ -2414,19 +2414,19 @@
    "high20": 16750.0,
    "low20": 15670.0,
    "position_pct": 63.0,
-   "volume": 103825,
-   "avg_volume20": 107162,
-   "volume_ratio": 0.97,
+   "volume": 173159,
+   "avg_volume20": 95854,
+   "volume_ratio": 1.81,
    "ma20": 16191,
    "trend_pct": 0.98,
    "momentum5_pct": 0.49,
    "scores": {
     "position": 63,
-    "volume": 32,
+    "volume": 60,
     "trend": 55,
     "momentum": 52
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "005300": {
    "name": "롯데칠성",
@@ -2439,19 +2439,19 @@
    "high20": 111800.0,
    "low20": 100100.0,
    "position_pct": 42.7,
-   "volume": 18781,
-   "avg_volume20": 27216,
-   "volume_ratio": 0.69,
+   "volume": 17133,
+   "avg_volume20": 22776,
+   "volume_ratio": 0.75,
    "ma20": 104700,
    "trend_pct": 0.38,
    "momentum5_pct": -0.47,
    "scores": {
     "position": 43,
-    "volume": 23,
+    "volume": 25,
     "trend": 52,
     "momentum": 48
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "097950": {
    "name": "CJ제일제당",
@@ -2464,19 +2464,19 @@
    "high20": 191100.0,
    "low20": 173000.0,
    "position_pct": 84.0,
-   "volume": 37279,
-   "avg_volume20": 50482,
-   "volume_ratio": 0.74,
+   "volume": 72564,
+   "avg_volume20": 48376,
+   "volume_ratio": 1.5,
    "ma20": 182445,
    "trend_pct": 3.15,
    "momentum5_pct": -0.95,
    "scores": {
     "position": 84,
-    "volume": 25,
+    "volume": 50,
     "trend": 66,
     "momentum": 45
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "001680": {
    "name": "대상",
@@ -2489,9 +2489,9 @@
    "high20": 17780.0,
    "low20": 15840.0,
    "position_pct": 16.5,
-   "volume": 102514,
-   "avg_volume20": 95024,
-   "volume_ratio": 1.08,
+   "volume": 102496,
+   "avg_volume20": 93781,
+   "volume_ratio": 1.09,
    "ma20": 16606,
    "trend_pct": -2.69,
    "momentum5_pct": -0.86,
@@ -2501,7 +2501,7 @@
     "trend": 37,
     "momentum": 46
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "257720": {
    "name": "실리콘투",
@@ -2514,94 +2514,94 @@
    "high20": 31100.0,
    "low20": 23200.0,
    "position_pct": 107.6,
-   "volume": 616368,
-   "avg_volume20": 1041884,
-   "volume_ratio": 0.59,
+   "volume": 772357,
+   "avg_volume20": 1023017,
+   "volume_ratio": 0.75,
    "ma20": 26762,
    "trend_pct": 18.45,
    "momentum5_pct": 7.09,
    "scores": {
     "position": 100,
-    "volume": 20,
+    "volume": 25,
     "trend": 100,
     "momentum": 85
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "278470": {
    "name": "에이피알",
    "code": "278470",
    "market": "코스닥",
    "symbol": "278470.KQ",
-   "price": 327000.0,
-   "prev_close": 327500.0,
-   "change_pct": -0.15,
+   "price": 315500.0,
+   "prev_close": 327000.0,
+   "change_pct": -3.52,
    "high20": 327500.0,
    "low20": 231000.0,
-   "position_pct": 99.5,
-   "volume": 237811,
-   "avg_volume20": 415567,
-   "volume_ratio": 0.57,
-   "ma20": 265400,
-   "trend_pct": 23.21,
-   "momentum5_pct": 11.99,
+   "position_pct": 87.6,
+   "volume": 327477,
+   "avg_volume20": 407275,
+   "volume_ratio": 0.8,
+   "ma20": 267725,
+   "trend_pct": 17.84,
+   "momentum5_pct": 5.7,
    "scores": {
-    "position": 99,
-    "volume": 19,
+    "position": 88,
+    "volume": 27,
     "trend": 100,
-    "momentum": 100
+    "momentum": 78
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "192820": {
    "name": "코스맥스",
    "code": "192820",
    "market": "코스닥",
    "symbol": "192820.KQ",
-   "price": 335500.0,
-   "prev_close": 327000.0,
-   "change_pct": 2.6,
+   "price": 334500.0,
+   "prev_close": 335500.0,
+   "change_pct": -0.3,
    "high20": 336500.0,
    "low20": 240000.0,
-   "position_pct": 99.0,
-   "volume": 104824,
-   "avg_volume20": 121771,
-   "volume_ratio": 0.86,
-   "ma20": 290375,
-   "trend_pct": 15.54,
-   "momentum5_pct": 2.6,
+   "position_pct": 97.9,
+   "volume": 82615,
+   "avg_volume20": 124327,
+   "volume_ratio": 0.66,
+   "ma20": 293875,
+   "trend_pct": 13.82,
+   "momentum5_pct": -0.59,
    "scores": {
-    "position": 99,
-    "volume": 29,
+    "position": 98,
+    "volume": 22,
     "trend": 100,
-    "momentum": 63
+    "momentum": 47
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "161890": {
    "name": "한국콜마",
    "code": "161890",
    "market": "코스닥",
    "symbol": "161890.KQ",
-   "price": 140900.0,
-   "prev_close": 137900.0,
-   "change_pct": 2.18,
-   "high20": 137900.0,
+   "price": 141500.0,
+   "prev_close": 140900.0,
+   "change_pct": 0.43,
+   "high20": 140900.0,
    "low20": 102900.0,
-   "position_pct": 108.6,
-   "volume": 161620,
-   "avg_volume20": 231079,
-   "volume_ratio": 0.7,
-   "ma20": 117785,
-   "trend_pct": 19.62,
-   "momentum5_pct": 9.82,
+   "position_pct": 101.6,
+   "volume": 160057,
+   "avg_volume20": 232234,
+   "volume_ratio": 0.69,
+   "ma20": 118795,
+   "trend_pct": 19.11,
+   "momentum5_pct": 7.85,
    "scores": {
     "position": 100,
     "volume": 23,
     "trend": 100,
-    "momentum": 99
+    "momentum": 89
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "028300": {
    "name": "HLB",
@@ -2614,19 +2614,19 @@
    "high20": 32400.0,
    "low20": 26750.0,
    "position_pct": 61.1,
-   "volume": 384384,
-   "avg_volume20": 614646,
-   "volume_ratio": 0.63,
+   "volume": 529577,
+   "avg_volume20": 580964,
+   "volume_ratio": 0.91,
    "ma20": 29042,
    "trend_pct": 3.99,
    "momentum5_pct": 4.14,
    "scores": {
     "position": 61,
-    "volume": 21,
+    "volume": 30,
     "trend": 70,
     "momentum": 71
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "196170": {
    "name": "알테오젠",
@@ -2639,19 +2639,19 @@
    "high20": 211500.0,
    "low20": 159700.0,
    "position_pct": 65.4,
-   "volume": 316715,
-   "avg_volume20": 622108,
-   "volume_ratio": 0.51,
+   "volume": 463647,
+   "avg_volume20": 611427,
+   "volume_ratio": 0.76,
    "ma20": 178370,
    "trend_pct": 8.54,
    "momentum5_pct": 13.68,
    "scores": {
     "position": 65,
-    "volume": 17,
+    "volume": 25,
     "trend": 93,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "141080": {
    "name": "리가켐바이오",
@@ -2664,19 +2664,19 @@
    "high20": 69200.0,
    "low20": 50400.0,
    "position_pct": 100.5,
-   "volume": 339320,
-   "avg_volume20": 304456,
-   "volume_ratio": 1.11,
+   "volume": 366826,
+   "avg_volume20": 301528,
+   "volume_ratio": 1.22,
    "ma20": 59605,
    "trend_pct": 16.27,
    "momentum5_pct": 22.22,
    "scores": {
     "position": 100,
-    "volume": 37,
+    "volume": 41,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "086520": {
    "name": "에코프로",
@@ -2689,19 +2689,19 @@
    "high20": 75300.0,
    "low20": 60600.0,
    "position_pct": 98.0,
-   "volume": 582091,
-   "avg_volume20": 836245,
-   "volume_ratio": 0.7,
+   "volume": 801536,
+   "avg_volume20": 798075,
+   "volume_ratio": 1.0,
    "ma20": 69300,
    "trend_pct": 8.23,
    "momentum5_pct": 17.19,
    "scores": {
     "position": 98,
-    "volume": 23,
+    "volume": 33,
     "trend": 91,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "247540": {
    "name": "에코프로비엠",
@@ -2714,19 +2714,19 @@
    "high20": 95000.0,
    "low20": 75900.0,
    "position_pct": 102.1,
-   "volume": 327291,
-   "avg_volume20": 466522,
-   "volume_ratio": 0.7,
+   "volume": 407708,
+   "avg_volume20": 443199,
+   "volume_ratio": 0.92,
    "ma20": 86995,
    "trend_pct": 9.66,
    "momentum5_pct": 17.63,
    "scores": {
     "position": 100,
-    "volume": 23,
+    "volume": 31,
     "trend": 98,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "035900": {
    "name": "JYP Ent.",
@@ -2739,44 +2739,44 @@
    "high20": 52200.0,
    "low20": 38700.0,
    "position_pct": 79.3,
-   "volume": 351879,
-   "avg_volume20": 882462,
-   "volume_ratio": 0.4,
+   "volume": 392964,
+   "avg_volume20": 873042,
+   "volume_ratio": 0.45,
    "ma20": 45792,
    "trend_pct": 7.88,
    "momentum5_pct": 1.44,
    "scores": {
     "position": 79,
-    "volume": 13,
+    "volume": 15,
     "trend": 89,
     "momentum": 57
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "352820": {
    "name": "하이브",
    "code": "352820",
    "market": "코스닥",
    "symbol": "352820.KQ",
-   "price": 185100.0,
-   "prev_close": 185300.0,
-   "change_pct": -0.11,
+   "price": 182000.0,
+   "prev_close": 185100.0,
+   "change_pct": -1.67,
    "high20": 190500.0,
-   "low20": 138000.0,
-   "position_pct": 89.7,
-   "volume": 303945,
-   "avg_volume20": 373012,
-   "volume_ratio": 0.81,
-   "ma20": 167580,
-   "trend_pct": 10.45,
-   "momentum5_pct": 4.64,
+   "low20": 143200.0,
+   "position_pct": 82.0,
+   "volume": 259224,
+   "avg_volume20": 344165,
+   "volume_ratio": 0.75,
+   "ma20": 169215,
+   "trend_pct": 7.56,
+   "momentum5_pct": -1.99,
    "scores": {
-    "position": 90,
-    "volume": 27,
-    "trend": 100,
-    "momentum": 73
+    "position": 82,
+    "volume": 25,
+    "trend": 88,
+    "momentum": 40
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "041510": {
    "name": "에스엠",
@@ -2789,19 +2789,19 @@
    "high20": 103300.0,
    "low20": 72900.0,
    "position_pct": 80.9,
-   "volume": 130580,
-   "avg_volume20": 278683,
-   "volume_ratio": 0.47,
+   "volume": 126514,
+   "avg_volume20": 276827,
+   "volume_ratio": 0.46,
    "ma20": 88545,
    "trend_pct": 10.11,
    "momentum5_pct": -2.69,
    "scores": {
     "position": 81,
-    "volume": 16,
+    "volume": 15,
     "trend": 100,
     "momentum": 37
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "122870": {
    "name": "YG엔터테인먼트",
@@ -2814,9 +2814,9 @@
    "high20": 51700.0,
    "low20": 39450.0,
    "position_pct": 90.2,
-   "volume": 84339,
-   "avg_volume20": 196520,
-   "volume_ratio": 0.43,
+   "volume": 82956,
+   "avg_volume20": 196119,
+   "volume_ratio": 0.42,
    "ma20": 46120,
    "trend_pct": 9.5,
    "momentum5_pct": 4.02,
@@ -2826,7 +2826,7 @@
     "trend": 97,
     "momentum": 70
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "293490": {
    "name": "카카오게임즈",
@@ -2839,19 +2839,19 @@
    "high20": 13410.0,
    "low20": 11500.0,
    "position_pct": 36.6,
-   "volume": 489487,
-   "avg_volume20": 614853,
-   "volume_ratio": 0.8,
+   "volume": 364801,
+   "avg_volume20": 561523,
+   "volume_ratio": 0.65,
    "ma20": 12334,
    "trend_pct": -1.09,
    "momentum5_pct": -6.44,
    "scores": {
     "position": 37,
-    "volume": 27,
+    "volume": 22,
     "trend": 45,
     "momentum": 18
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "035760": {
    "name": "CJ ENM",
@@ -2864,8 +2864,8 @@
    "high20": 55000.0,
    "low20": 38400.0,
    "position_pct": 94.6,
-   "volume": 99658,
-   "avg_volume20": 174943,
+   "volume": 98424,
+   "avg_volume20": 173985,
    "volume_ratio": 0.57,
    "ma20": 47338,
    "trend_pct": 14.29,
@@ -2876,7 +2876,7 @@
     "trend": 100,
     "momentum": 45
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "145020": {
    "name": "휴젤",
@@ -2889,19 +2889,19 @@
    "high20": 213500.0,
    "low20": 187100.0,
    "position_pct": 58.3,
-   "volume": 39439,
-   "avg_volume20": 55862,
-   "volume_ratio": 0.71,
+   "volume": 44772,
+   "avg_volume20": 53564,
+   "volume_ratio": 0.84,
    "ma20": 200805,
    "trend_pct": 0.84,
    "momentum5_pct": -2.64,
    "scores": {
     "position": 58,
-    "volume": 24,
+    "volume": 28,
     "trend": 54,
     "momentum": 37
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "214150": {
    "name": "클래시스",
@@ -2914,69 +2914,69 @@
    "high20": 26050.0,
    "low20": 20300.0,
    "position_pct": 59.1,
-   "volume": 210313,
-   "avg_volume20": 376713,
-   "volume_ratio": 0.56,
+   "volume": 238274,
+   "avg_volume20": 370598,
+   "volume_ratio": 0.64,
    "ma20": 23225,
    "trend_pct": 2.05,
    "momentum5_pct": 11.01,
    "scores": {
     "position": 59,
-    "volume": 19,
+    "volume": 21,
     "trend": 60,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "326030": {
    "name": "SK바이오팜",
    "code": "326030",
    "market": "코스닥",
    "symbol": "326030.KQ",
-   "price": 92600.0,
-   "prev_close": 92500.0,
-   "change_pct": 0.11,
+   "price": 92400.0,
+   "prev_close": 92600.0,
+   "change_pct": -0.22,
    "high20": 97500.0,
-   "low20": 80700.0,
-   "position_pct": 70.8,
-   "volume": 173572,
-   "avg_volume20": 290756,
-   "volume_ratio": 0.6,
-   "ma20": 88870,
-   "trend_pct": 4.2,
-   "momentum5_pct": 3.46,
+   "low20": 81100.0,
+   "position_pct": 68.9,
+   "volume": 198325,
+   "avg_volume20": 283933,
+   "volume_ratio": 0.7,
+   "ma20": 88960,
+   "trend_pct": 3.87,
+   "momentum5_pct": 2.1,
    "scores": {
-    "position": 71,
-    "volume": 20,
-    "trend": 71,
-    "momentum": 67
+    "position": 69,
+    "volume": 23,
+    "trend": 69,
+    "momentum": 60
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "302440": {
    "name": "SK바이오사이언스",
    "code": "302440",
    "market": "코스닥",
    "symbol": "302440.KQ",
-   "price": 39000.0,
-   "prev_close": 39650.0,
-   "change_pct": -1.64,
+   "price": 38700.0,
+   "prev_close": 39000.0,
+   "change_pct": -0.77,
    "high20": 40600.0,
-   "low20": 34500.0,
-   "position_pct": 73.8,
-   "volume": 70431,
-   "avg_volume20": 124172,
-   "volume_ratio": 0.57,
-   "ma20": 39035,
-   "trend_pct": -0.09,
-   "momentum5_pct": -2.99,
+   "low20": 36850.0,
+   "position_pct": 49.3,
+   "volume": 87943,
+   "avg_volume20": 122637,
+   "volume_ratio": 0.72,
+   "ma20": 39122,
+   "trend_pct": -1.08,
+   "momentum5_pct": -2.03,
    "scores": {
-    "position": 74,
-    "volume": 19,
-    "trend": 50,
-    "momentum": 35
+    "position": 49,
+    "volume": 24,
+    "trend": 45,
+    "momentum": 40
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "131100": {
    "name": "스튜디오드래곤",
@@ -2989,19 +2989,19 @@
    "high20": 4070.0,
    "low20": 3345.0,
    "position_pct": 18.6,
-   "volume": 3766,
-   "avg_volume20": 21832,
-   "volume_ratio": 0.17,
+   "volume": 9330,
+   "avg_volume20": 21831,
+   "volume_ratio": 0.43,
    "ma20": 3682,
    "trend_pct": -5.49,
    "momentum5_pct": 2.81,
    "scores": {
     "position": 19,
-    "volume": 6,
+    "volume": 14,
     "trend": 23,
     "momentum": 64
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "036830": {
    "name": "솔브레인",
@@ -3014,19 +3014,19 @@
    "high20": 39850.0,
    "low20": 32650.0,
    "position_pct": 58.3,
-   "volume": 38985,
-   "avg_volume20": 42917,
-   "volume_ratio": 0.91,
+   "volume": 57243,
+   "avg_volume20": 42087,
+   "volume_ratio": 1.36,
    "ma20": 35508,
    "trend_pct": 3.78,
    "momentum5_pct": 9.51,
    "scores": {
     "position": 58,
-    "volume": 30,
+    "volume": 45,
     "trend": 69,
     "momentum": 98
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "058470": {
    "name": "리노공업",
@@ -3039,19 +3039,19 @@
    "high20": 53900.0,
    "low20": 44700.0,
    "position_pct": 126.1,
-   "volume": 423440,
-   "avg_volume20": 627618,
-   "volume_ratio": 0.67,
+   "volume": 831109,
+   "avg_volume20": 603445,
+   "volume_ratio": 1.38,
    "ma20": 49828,
    "trend_pct": 12.99,
    "momentum5_pct": 20.43,
    "scores": {
     "position": 100,
-    "volume": 22,
+    "volume": 46,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "039030": {
    "name": "이오테크닉스",
@@ -3064,19 +3064,19 @@
    "high20": 373000.0,
    "low20": 282000.0,
    "position_pct": 56.0,
-   "volume": 61999,
-   "avg_volume20": 112342,
-   "volume_ratio": 0.55,
+   "volume": 109217,
+   "avg_volume20": 108368,
+   "volume_ratio": 1.01,
    "ma20": 319450,
    "trend_pct": 4.24,
    "momentum5_pct": 16.43,
    "scores": {
     "position": 56,
-    "volume": 18,
+    "volume": 34,
     "trend": 71,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "240810": {
    "name": "원익IPS",
@@ -3089,19 +3089,19 @@
    "high20": 79700.0,
    "low20": 63800.0,
    "position_pct": 89.9,
-   "volume": 520412,
-   "avg_volume20": 838986,
-   "volume_ratio": 0.62,
+   "volume": 957261,
+   "avg_volume20": 824604,
+   "volume_ratio": 1.16,
    "ma20": 71310,
    "trend_pct": 9.52,
    "momentum5_pct": 21.09,
    "scores": {
     "position": 90,
-    "volume": 21,
+    "volume": 39,
     "trend": 98,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "036930": {
    "name": "주성엔지니어링",
@@ -3114,19 +3114,19 @@
    "high20": 178400.0,
    "low20": 132700.0,
    "position_pct": 84.7,
-   "volume": 1188894,
-   "avg_volume20": 1613209,
-   "volume_ratio": 0.74,
+   "volume": 2004122,
+   "avg_volume20": 1610630,
+   "volume_ratio": 1.24,
    "ma20": 154530,
    "trend_pct": 10.92,
    "momentum5_pct": 24.93,
    "scores": {
     "position": 85,
-    "volume": 25,
+    "volume": 41,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "065350": {
    "name": "신성델타테크",
@@ -3139,19 +3139,19 @@
    "high20": 33250.0,
    "low20": 27150.0,
    "position_pct": 91.0,
-   "volume": 156392,
-   "avg_volume20": 124824,
-   "volume_ratio": 1.25,
+   "volume": 1115043,
+   "avg_volume20": 128704,
+   "volume_ratio": 8.66,
    "ma20": 29935,
    "trend_pct": 9.24,
    "momentum5_pct": 11.79,
    "scores": {
     "position": 91,
-    "volume": 42,
+    "volume": 100,
     "trend": 96,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "121600": {
    "name": "나노신소재",
@@ -3164,19 +3164,19 @@
    "high20": 76300.0,
    "low20": 57800.0,
    "position_pct": 111.9,
-   "volume": 226341,
-   "avg_volume20": 219624,
-   "volume_ratio": 1.03,
+   "volume": 289575,
+   "avg_volume20": 214659,
+   "volume_ratio": 1.35,
    "ma20": 68280,
    "trend_pct": 14.97,
    "momentum5_pct": 19.48,
    "scores": {
     "position": 100,
-    "volume": 34,
+    "volume": 45,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "214370": {
    "name": "케어젠",
@@ -3189,19 +3189,19 @@
    "high20": 30800.0,
    "low20": 25350.0,
    "position_pct": 70.6,
-   "volume": 98975,
-   "avg_volume20": 97749,
-   "volume_ratio": 1.01,
+   "volume": 85196,
+   "avg_volume20": 96061,
+   "volume_ratio": 0.89,
    "ma20": 28000,
    "trend_pct": 4.29,
    "momentum5_pct": 6.57,
    "scores": {
     "position": 71,
-    "volume": 34,
+    "volume": 30,
     "trend": 71,
     "momentum": 83
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "237690": {
    "name": "에스티팜",
@@ -3214,19 +3214,19 @@
    "high20": 86900.0,
    "low20": 70200.0,
    "position_pct": 80.2,
-   "volume": 64723,
-   "avg_volume20": 102285,
-   "volume_ratio": 0.63,
+   "volume": 137421,
+   "avg_volume20": 97494,
+   "volume_ratio": 1.41,
    "ma20": 76085,
    "trend_pct": 9.88,
    "momentum5_pct": 6.23,
    "scores": {
     "position": 80,
-    "volume": 21,
+    "volume": 47,
     "trend": 99,
     "momentum": 81
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "064760": {
    "name": "티씨케이",
@@ -3239,19 +3239,19 @@
    "high20": 187200.0,
    "low20": 137400.0,
    "position_pct": 102.0,
-   "volume": 47546,
-   "avg_volume20": 72263,
-   "volume_ratio": 0.66,
+   "volume": 56344,
+   "avg_volume20": 69519,
+   "volume_ratio": 0.81,
    "ma20": 171050,
    "trend_pct": 10.03,
    "momentum5_pct": 19.19,
    "scores": {
     "position": 100,
-    "volume": 22,
+    "volume": 27,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "084370": {
    "name": "유진테크",
@@ -3264,19 +3264,19 @@
    "high20": 85600.0,
    "low20": 67700.0,
    "position_pct": 111.7,
-   "volume": 130222,
-   "avg_volume20": 262528,
-   "volume_ratio": 0.5,
+   "volume": 199667,
+   "avg_volume20": 258270,
+   "volume_ratio": 0.77,
    "ma20": 76450,
    "trend_pct": 14.72,
    "momentum5_pct": 25.29,
    "scores": {
     "position": 100,
-    "volume": 17,
+    "volume": 26,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "253450": {
    "name": "동진쎄미켐",
@@ -3289,19 +3289,19 @@
    "high20": 34750.0,
    "low20": 22250.0,
    "position_pct": 74.0,
-   "volume": 226889,
-   "avg_volume20": 382606,
-   "volume_ratio": 0.59,
+   "volume": 303443,
+   "avg_volume20": 386276,
+   "volume_ratio": 0.79,
    "ma20": 28358,
    "trend_pct": 11.08,
    "momentum5_pct": -7.22,
    "scores": {
     "position": 74,
-    "volume": 20,
+    "volume": 26,
     "trend": 100,
     "momentum": 14
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "078600": {
    "name": "대주전자재료",
@@ -3314,19 +3314,19 @@
    "high20": 105100.0,
    "low20": 72800.0,
    "position_pct": 110.5,
-   "volume": 341630,
-   "avg_volume20": 271491,
-   "volume_ratio": 1.26,
+   "volume": 270054,
+   "avg_volume20": 273573,
+   "volume_ratio": 0.99,
    "ma20": 87055,
    "trend_pct": 24.63,
    "momentum5_pct": 23.86,
    "scores": {
     "position": 100,
-    "volume": 42,
+    "volume": 33,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "087010": {
    "name": "펩트론",
@@ -3339,19 +3339,19 @@
    "high20": 99500.0,
    "low20": 81000.0,
    "position_pct": 89.7,
-   "volume": 103555,
-   "avg_volume20": 156349,
-   "volume_ratio": 0.66,
+   "volume": 195821,
+   "avg_volume20": 153411,
+   "volume_ratio": 1.28,
    "ma20": 91480,
    "trend_pct": 6.69,
    "momentum5_pct": 15.78,
    "scores": {
     "position": 90,
-    "volume": 22,
+    "volume": 43,
     "trend": 83,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "000250": {
    "name": "삼천당제약",
@@ -3364,19 +3364,19 @@
    "high20": 193600.0,
    "low20": 137300.0,
    "position_pct": 117.6,
-   "volume": 119608,
-   "avg_volume20": 187588,
-   "volume_ratio": 0.64,
+   "volume": 188568,
+   "avg_volume20": 188460,
+   "volume_ratio": 1.0,
    "ma20": 169670,
    "trend_pct": 19.94,
    "momentum5_pct": 22.3,
    "scores": {
     "position": 100,
-    "volume": 21,
+    "volume": 33,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "067630": {
    "name": "HLB생명과학",
@@ -3389,19 +3389,19 @@
    "high20": 2710.0,
    "low20": 2205.0,
    "position_pct": 39.6,
-   "volume": 135551,
-   "avg_volume20": 667895,
-   "volume_ratio": 0.2,
+   "volume": 153434,
+   "avg_volume20": 659397,
+   "volume_ratio": 0.23,
    "ma20": 2424,
    "trend_pct": -0.77,
    "momentum5_pct": 3.66,
    "scores": {
     "position": 40,
-    "volume": 7,
+    "volume": 8,
     "trend": 46,
     "momentum": 68
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "277810": {
    "name": "레인보우로보틱스",
@@ -3414,19 +3414,19 @@
    "high20": 584000.0,
    "low20": 302500.0,
    "position_pct": 104.3,
-   "volume": 208223,
-   "avg_volume20": 185191,
-   "volume_ratio": 1.12,
+   "volume": 485671,
+   "avg_volume20": 192786,
+   "volume_ratio": 2.52,
    "ma20": 429950,
    "trend_pct": 38.62,
    "momentum5_pct": 27.62,
    "scores": {
     "position": 100,
-    "volume": 37,
+    "volume": 84,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "108490": {
    "name": "로보티즈",
@@ -3439,19 +3439,19 @@
    "high20": 304500.0,
    "low20": 205500.0,
    "position_pct": 97.0,
-   "volume": 258804,
-   "avg_volume20": 335669,
-   "volume_ratio": 0.77,
+   "volume": 504108,
+   "avg_volume20": 341162,
+   "volume_ratio": 1.48,
    "ma20": 257750,
    "trend_pct": 16.97,
    "momentum5_pct": 7.49,
    "scores": {
     "position": 97,
-    "volume": 26,
+    "volume": 49,
     "trend": 100,
     "momentum": 87
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "131970": {
    "name": "두산테스나",
@@ -3464,19 +3464,19 @@
    "high20": 76900.0,
    "low20": 57000.0,
    "position_pct": 104.5,
-   "volume": 223567,
-   "avg_volume20": 340423,
-   "volume_ratio": 0.66,
+   "volume": 378749,
+   "avg_volume20": 329148,
+   "volume_ratio": 1.15,
    "ma20": 68465,
    "trend_pct": 13.63,
    "momentum5_pct": 36.49,
    "scores": {
     "position": 100,
-    "volume": 22,
+    "volume": 38,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "089030": {
    "name": "테크윙",
@@ -3489,19 +3489,19 @@
    "high20": 38800.0,
    "low20": 28250.0,
    "position_pct": 99.1,
-   "volume": 329361,
-   "avg_volume20": 469071,
-   "volume_ratio": 0.7,
+   "volume": 719857,
+   "avg_volume20": 461250,
+   "volume_ratio": 1.56,
    "ma20": 35042,
    "trend_pct": 10.44,
    "momentum5_pct": 21.89,
    "scores": {
     "position": 99,
-    "volume": 23,
+    "volume": 52,
     "trend": 100,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   },
   "078350": {
    "name": "한양디지텍",
@@ -3514,19 +3514,19 @@
    "high20": 31000.0,
    "low20": 19450.0,
    "position_pct": 34.6,
-   "volume": 158345,
-   "avg_volume20": 510885,
-   "volume_ratio": 0.31,
+   "volume": 224393,
+   "avg_volume20": 494886,
+   "volume_ratio": 0.45,
    "ma20": 24118,
    "trend_pct": -2.77,
    "momentum5_pct": 20.57,
    "scores": {
     "position": 35,
-    "volume": 10,
+    "volume": 15,
     "trend": 36,
     "momentum": 100
    },
-   "as_of": "2026-12-03"
+   "as_of": "2026-12-04"
   }
  }
 }
